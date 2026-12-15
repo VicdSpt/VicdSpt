@@ -6,13 +6,7 @@
 
 ## 🧑‍💻 About Me
  
-I'm a **Web Developer** based in Brussels 🇧🇪, graduated from **Wild Code School**.  
-Passionate about building clean, modern web applications — and yes, I enjoy debugging too.
- 
-- 🎓 Graduated from **Wild Code School** — Développeur Web
-- 🌱 Always learning new technologies and discovering new fields
-- 💻 I love building fun side projects and solving tricky bugs
-- 📍 Brussels, Belgium — open to opportunities in **Lille**, **Paris**, and **Remote**
+I'm a **Technical Support Engineer** based in Brussels 🇧🇪 working at [Chift](https://www.chift.eu/fr)
 
 ## 🛠️ Technologies & Tools
 
